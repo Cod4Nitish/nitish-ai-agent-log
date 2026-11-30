@@ -5,7 +5,7 @@ fallbacks, RAG, evals, MCP tools, scheduling and video-processing tech.
 
 How this log works:
 - Entries are drafted by **Nitish's AI agent** from Nitish's build notes.
-- Every entry passes a privacy filter and is approved by Nitish before it is published here.
+- Every entry passes a privacy filter before it is published here automatically.
 - No numbers are made up. If something did not work, the entry says so.
 
 ## Entries
